@@ -1,0 +1,1 @@
+export const productPrompt=(p:string)=>`Analyze ${p} for Bangladesh ecommerce. Return JSON with summary, winningScore, demand, competition, buyingPrice, sellingPrice, profit, targetCustomer, marketingAngle, offer, season, risks and recommendation.`

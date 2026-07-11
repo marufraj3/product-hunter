@@ -1,0 +1,1 @@
+import{NextRequest,NextResponse}from"next/server";import{COOKIE,valid}from"@/lib/auth";export async function proxy(r:NextRequest){if(!await valid(r.cookies.get(COOKIE)?.value,process.env.APP_SECRET_KEY))return NextResponse.redirect(new URL("/login",r.url));return NextResponse.next()}export const config={matcher:["/dashboard/:path*"]}

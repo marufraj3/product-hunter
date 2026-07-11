@@ -1,0 +1,1 @@
+export type Costs={buying:number;packaging:number;delivery:number;marketing:number;other:number;selling:number};export function profit(c:Costs){const cost=c.buying+c.packaging+c.delivery+c.marketing+c.other,net=c.selling-cost;return{cost,net,margin:c.selling?net/c.selling*100:0,roi:cost?net/cost*100:0,breakEven:cost,recommended:cost/.65}}
